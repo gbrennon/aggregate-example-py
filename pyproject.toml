@@ -1,0 +1,25 @@
+[project]
+name = "aggregate-example-py"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Glauber Brennon", email = "glauberbrennon@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+aggregate-example-py = "aggregate_example_py:main"
+
+[build-system]
+requires = ["uv_build>=0.9.18,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
+docs = [
+    "mkdocs>=1.6.1",
+]
