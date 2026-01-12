@@ -1,0 +1,4 @@
+site_name: Aggregate Example Py
+theme:
+  name: terminal
+  palette: gruvbox_dark

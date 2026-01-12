@@ -16,3 +16,6 @@ class OrderItem:
 
     def __repr__(self) -> str:
         return f"OrderItem(id={self.id}, product_name='{self.product_name}', quantity={self.quantity}, price={self.price})"
+
+    def copy(self) -> "OrderItem":
+        return OrderItem(self.id, self.product_name, self.quantity, self.price)

@@ -26,7 +26,11 @@ The `Order` class represents an order and contains a list of `OrderItem` objects
 ### Methods
 - `__init__(self) -> None`: Constructor to initialize an empty list of order items.
 - `add_item(self, item: OrderItem) -> None`: Adds an order item to the list.
-- `items(self) -> List[OrderItem]`: Property to return the list of order items directly.
+- `items(self) -> List[OrderItem]`: Property to return a defensive copy of the list of order items to prevent external modification.
+
+### Defensive Copying
+
+To prevent external modification of `OrderItem` instances, the `items` property returns a list of copies of the internal `OrderItem` objects. This ensures that the internal state of the `Order` class cannot be altered by external code, maintaining proper encapsulation.
 
 ## Type Hints
 
